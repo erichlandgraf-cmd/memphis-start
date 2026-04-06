@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Memphis Zoo Custodial Start</title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
+    .screen {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      background: url("./assets/Start_URL_Background2.png") center center / cover no-repeat;
+    }
+
+    @media (max-width: 430px) and (min-height: 800px) {
+      .screen {
+        background-position: center top;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen" aria-label="Memphis Zoo custodial start image"></div>
+</body>
+</html>
